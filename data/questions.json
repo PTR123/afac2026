@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "Q001",
+    "question": "根据《保险法》规定，保险公司注册资本最低限额是多少亿元？",
+    "option_A": "1亿元",
+    "option_B": "2亿元",
+    "option_C": "5亿元",
+    "option_D": "10亿元",
+    "type": "single",
+    "doc_ids": ["insurance_law"]
+  },
+  {
+    "qid": "Q002",
+    "question": "以下哪些属于保险公司的资金运用形式？（多选）",
+    "option_A": "银行存款",
+    "option_B": "买卖债券",
+    "option_C": "买卖股票",
+    "option_D": "投资不动产",
+    "type": "multi",
+    "doc_ids": ["insurance_law"]
+  },
+  {
+    "qid": "Q003",
+    "question": "偿付能力充足率低于70%的保险公司，监管机构可以采取哪些措施？",
+    "option_A": "责令增加资本金",
+    "option_B": "限制业务范围",
+    "option_C": "停止新业务",
+    "option_D": "接管保险公司",
+    "type": "single",
+    "doc_ids": ["insurance_regulation"]
+  }
+]
